@@ -4,7 +4,7 @@
 </p>
 
 # 💫 About Me
-🚀 **DevOps / Platform Engineer** · building CI/CD platforms, Infrastructure as Code and Kubernetes environments, now specialising in **GPU & AI infrastructure**
+🚀 **DevOps / Platform Engineer** · building CI/CD platforms, Infrastructure as Code and Kubernetes environments, now specialising in **GPU & AI infrastructure**<br>
 📍 Munich, Germany
 
 - 🔧 **Infineon:** built a reusable GitLab CI/CD release platform for **150+ engineering libraries** (4-line adoption, Jira-automated releases, semantic versioning)
@@ -16,7 +16,7 @@
 ## 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,helm,terraform,ansible,gitlab,githubactions,jenkins,python,bash,cpp,prometheus,grafana,git,linux&perline=9" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,terraform,ansible,gitlab,githubactions,jenkins,python,bash,cpp,prometheus,grafana,git,linux&perline=9" alt="Tech stack" />
 </p>
 
 <p align="center"><b>HPC & GPU:</b> Slurm · MPI · NVIDIA GH200 · CUDA MPS · Nsight · DCGM</p>
