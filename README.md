@@ -16,5 +16,9 @@
 | [google_compute_vpn_gateway](https://github.com/vikashkumar707/google_compute_vpn_gateway) | Terraform module + GitHub Actions for GCP VPN |
 | [Github_Action_Terraform_AWS](https://github.com/vikashkumar707/Github_Action_Terraform_AWS) | Terraform on AWS through CI/CD |
 | [bicep-workflow](https://github.com/vikashkumar707/bicep-workflow) | Azure IaC with Bicep + GitHub Actions |
+### 🐍 Contribution snake
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vikashkumar707/vikashkumar707/output/snake.svg" alt="Snake animation of my GitHub contributions" />
+</p>
 
 📫 [LinkedIn](https://www.linkedin.com/in/vikash-kumar-642508203/) · open to DevOps, Platform, SRE and AI-infra roles
