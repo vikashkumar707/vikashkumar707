@@ -48,7 +48,11 @@
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vikashkumar707/vikashkumar707/output/snake.svg" alt="Snake animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vikashkumar707/vikashkumar707/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vikashkumar707/vikashkumar707/output/snake.svg" />
+    <img src="https://raw.githubusercontent.com/vikashkumar707/vikashkumar707/output/snake.svg" alt="Snake animation" />
+  </picture>
 </p>
 
 ---
